@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/harshyadav-25/DSA/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3301-maximize-the-total-height-of-unique-towers](https://github.com/harshyadav-25/DSA/tree/master/3301-maximize-the-total-height-of-unique-towers) |
 | [3364-minimum-positive-sum-subarray](https://github.com/harshyadav-25/DSA/tree/master/3364-minimum-positive-sum-subarray) |
+| [3392-count-subarrays-of-length-three-with-a-condition](https://github.com/harshyadav-25/DSA/tree/master/3392-count-subarrays-of-length-three-with-a-condition) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/harshyadav-25/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3483-unique-3-digit-even-numbers](https://github.com/harshyadav-25/DSA/tree/master/3483-unique-3-digit-even-numbers) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/harshyadav-25/DSA/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
