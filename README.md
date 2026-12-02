@@ -519,6 +519,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0620-not-boring-movies](https://github.com/harshyadav-25/DSA/tree/master/0620-not-boring-movies) |
 | [0627-swap-sex-of-employees](https://github.com/harshyadav-25/DSA/tree/master/0627-swap-sex-of-employees) |
 | [1683-invalid-tweets](https://github.com/harshyadav-25/DSA/tree/master/1683-invalid-tweets) |
+| [3475-dna-pattern-recognition](https://github.com/harshyadav-25/DSA/tree/master/3475-dna-pattern-recognition) |
 ## Sliding Window
 |  |
 | ------- |
