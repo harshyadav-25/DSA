@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/harshyadav-25/DSA/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/harshyadav-25/DSA/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/harshyadav-25/DSA/tree/master/0059-spiral-matrix-ii) |
+| [0079-word-search](https://github.com/harshyadav-25/DSA/tree/master/0079-word-search) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/harshyadav-25/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/harshyadav-25/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/harshyadav-25/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -189,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/harshyadav-25/DSA/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/harshyadav-25/DSA/tree/master/0058-length-of-last-word) |
 | [0076-minimum-window-substring](https://github.com/harshyadav-25/DSA/tree/master/0076-minimum-window-substring) |
+| [0079-word-search](https://github.com/harshyadav-25/DSA/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/harshyadav-25/DSA/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/harshyadav-25/DSA/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/harshyadav-25/DSA/tree/master/0257-binary-tree-paths) |
@@ -460,6 +462,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/harshyadav-25/DSA/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/harshyadav-25/DSA/tree/master/0059-spiral-matrix-ii) |
+| [0079-word-search](https://github.com/harshyadav-25/DSA/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/harshyadav-25/DSA/tree/master/0200-number-of-islands) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/harshyadav-25/DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0994-rotting-oranges](https://github.com/harshyadav-25/DSA/tree/master/0994-rotting-oranges) |
@@ -716,6 +719,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/harshyadav-25/DSA/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/harshyadav-25/DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/harshyadav-25/DSA/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/harshyadav-25/DSA/tree/master/0100-same-tree) |
@@ -836,6 +840,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0039-combination-sum](https://github.com/harshyadav-25/DSA/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/harshyadav-25/DSA/tree/master/0040-combination-sum-ii) |
+| [0079-word-search](https://github.com/harshyadav-25/DSA/tree/master/0079-word-search) |
 | [0113-path-sum-ii](https://github.com/harshyadav-25/DSA/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/harshyadav-25/DSA/tree/master/0257-binary-tree-paths) |
 ## Binary Lifting
