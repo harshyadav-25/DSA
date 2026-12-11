@@ -1,13 +1,17 @@
 class Solution {
 private:
-    bool dfs(vector<vector<int>>& adj, vector<int>& color, int curr, int currColor){
+    bool bfs(vector<vector<int>>& adj, vector<int>& color, int curr, int currColor){
         color[curr] = currColor;
-        for(auto& v : adj[curr]){
-            if(color[v] == color[curr]) return false;
-            if(color[v] == -1){
-                int nextColor = 1 - color[curr];
-                if(dfs(adj, color, v, nextColor) == false){
-                    return false;
+        queue<int> q;
+        q.push(curr);
+        while(!q.empty()){
+            int u = q.front();
+            q.pop();
+            for(auto& v : adj[u]){
+                if(color[u] == color[v]) return false;
+                if(color[v] == -1){
+                    color[v] = 1 - color[u];
+                    q.push(v);
                 }
             }
         }
@@ -19,7 +23,7 @@ public:
         vector<int> color(n, -1);
         for(int i = 0; i < n; i++){
             if(color[i] == -1){
-                if(dfs(graph, color, i, 1) == false){
+                if(bfs(graph, color, i, 1) == false){
                     return false;
                 }
             }
