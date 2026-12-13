@@ -769,6 +769,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0886-possible-bipartition](https://github.com/harshyadav-25/DSA/tree/master/0886-possible-bipartition) |
 | [0897-increasing-order-search-tree](https://github.com/harshyadav-25/DSA/tree/master/0897-increasing-order-search-tree) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/harshyadav-25/DSA/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
+| [1042-flower-planting-with-no-adjacent](https://github.com/harshyadav-25/DSA/tree/master/1042-flower-planting-with-no-adjacent) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/harshyadav-25/DSA/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [1971-find-if-path-exists-in-graph](https://github.com/harshyadav-25/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/harshyadav-25/DSA/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -855,6 +856,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0841-keys-and-rooms](https://github.com/harshyadav-25/DSA/tree/master/0841-keys-and-rooms) |
 | [0886-possible-bipartition](https://github.com/harshyadav-25/DSA/tree/master/0886-possible-bipartition) |
 | [0994-rotting-oranges](https://github.com/harshyadav-25/DSA/tree/master/0994-rotting-oranges) |
+| [1042-flower-planting-with-no-adjacent](https://github.com/harshyadav-25/DSA/tree/master/1042-flower-planting-with-no-adjacent) |
 | [1971-find-if-path-exists-in-graph](https://github.com/harshyadav-25/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## DP on Trees
 |  |
@@ -973,6 +975,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/harshyadav-25/DSA/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/harshyadav-25/DSA/tree/master/0841-keys-and-rooms) |
 | [0886-possible-bipartition](https://github.com/harshyadav-25/DSA/tree/master/0886-possible-bipartition) |
+| [1042-flower-planting-with-no-adjacent](https://github.com/harshyadav-25/DSA/tree/master/1042-flower-planting-with-no-adjacent) |
 | [1971-find-if-path-exists-in-graph](https://github.com/harshyadav-25/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Union-Find
 |  |
@@ -1013,6 +1016,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/harshyadav-25/DSA/tree/master/0785-is-graph-bipartite) |
 | [0886-possible-bipartition](https://github.com/harshyadav-25/DSA/tree/master/0886-possible-bipartition) |
+| [1042-flower-planting-with-no-adjacent](https://github.com/harshyadav-25/DSA/tree/master/1042-flower-planting-with-no-adjacent) |
 ## Bipartite Graph
 |  |
 | ------- |
