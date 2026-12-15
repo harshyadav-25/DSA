@@ -1,11 +1,19 @@
 class Solution {
 public:
-    int dfs(vector<vector<int>>& adj,vector<bool>& visited, int u){
-        visited[u] = true;
-        int size = 1;
-        for(auto& v : adj[u]){
-            if(!visited[v]){
-                size+= dfs(adj, visited, v);
+    int bfs(vector<vector<int>>& adj,vector<bool>& visited, int node){
+        visited[node] = true;
+        queue<int> q;
+        q.push(node);
+        int size = 0;
+        while(!q.empty()){
+            int u = q.front();
+            q.pop();
+            size++;
+            for(auto& v : adj[u]){
+                if(!visited[v]){
+                    visited[v] = true;
+                    q.push(v);
+                }
             }
         }
         return size;
@@ -23,7 +31,7 @@ public:
         vector<bool> visited(n, false);
         for(int i = 0; i < n; i++){
             if(!visited[i]){
-                int size = dfs(adj,visited,i);
+                int size = bfs(adj,visited,i);
                 total += size * rem;
                 rem += size;
             }
