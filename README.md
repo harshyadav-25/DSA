@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/harshyadav-25/DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/harshyadav-25/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/harshyadav-25/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0463-island-perimeter](https://github.com/harshyadav-25/DSA/tree/master/0463-island-perimeter) |
 | [0485-max-consecutive-ones](https://github.com/harshyadav-25/DSA/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/harshyadav-25/DSA/tree/master/0496-next-greater-element-i) |
 | [0506-relative-ranks](https://github.com/harshyadav-25/DSA/tree/master/0506-relative-ranks) |
@@ -481,6 +482,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/harshyadav-25/DSA/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/harshyadav-25/DSA/tree/master/0200-number-of-islands) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/harshyadav-25/DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0463-island-perimeter](https://github.com/harshyadav-25/DSA/tree/master/0463-island-perimeter) |
 | [0994-rotting-oranges](https://github.com/harshyadav-25/DSA/tree/master/0994-rotting-oranges) |
 | [1260-shift-2d-grid](https://github.com/harshyadav-25/DSA/tree/master/1260-shift-2d-grid) |
 | [1992-find-all-groups-of-farmland](https://github.com/harshyadav-25/DSA/tree/master/1992-find-all-groups-of-farmland) |
@@ -765,6 +767,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/harshyadav-25/DSA/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/harshyadav-25/DSA/tree/master/0257-binary-tree-paths) |
 | [0437-path-sum-iii](https://github.com/harshyadav-25/DSA/tree/master/0437-path-sum-iii) |
+| [0463-island-perimeter](https://github.com/harshyadav-25/DSA/tree/master/0463-island-perimeter) |
 | [0501-find-mode-in-binary-search-tree](https://github.com/harshyadav-25/DSA/tree/master/0501-find-mode-in-binary-search-tree) |
 | [0538-convert-bst-to-greater-tree](https://github.com/harshyadav-25/DSA/tree/master/0538-convert-bst-to-greater-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/harshyadav-25/DSA/tree/master/0543-diameter-of-binary-tree) |
@@ -860,6 +863,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/harshyadav-25/DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/harshyadav-25/DSA/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/harshyadav-25/DSA/tree/master/0226-invert-binary-tree) |
+| [0463-island-perimeter](https://github.com/harshyadav-25/DSA/tree/master/0463-island-perimeter) |
 | [0547-number-of-provinces](https://github.com/harshyadav-25/DSA/tree/master/0547-number-of-provinces) |
 | [0743-network-delay-time](https://github.com/harshyadav-25/DSA/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/harshyadav-25/DSA/tree/master/0785-is-graph-bipartite) |
