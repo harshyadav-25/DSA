@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/harshyadav-25/DSA/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/harshyadav-25/DSA/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/harshyadav-25/DSA/tree/master/0059-spiral-matrix-ii) |
+| [0064-minimum-path-sum](https://github.com/harshyadav-25/DSA/tree/master/0064-minimum-path-sum) |
 | [0079-word-search](https://github.com/harshyadav-25/DSA/tree/master/0079-word-search) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/harshyadav-25/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/harshyadav-25/DSA/tree/master/0084-largest-rectangle-in-histogram) |
@@ -480,6 +481,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/harshyadav-25/DSA/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/harshyadav-25/DSA/tree/master/0059-spiral-matrix-ii) |
+| [0064-minimum-path-sum](https://github.com/harshyadav-25/DSA/tree/master/0064-minimum-path-sum) |
 | [0079-word-search](https://github.com/harshyadav-25/DSA/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/harshyadav-25/DSA/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/harshyadav-25/DSA/tree/master/0200-number-of-islands) |
@@ -649,6 +651,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0064-minimum-path-sum](https://github.com/harshyadav-25/DSA/tree/master/0064-minimum-path-sum) |
 | [0118-pascals-triangle](https://github.com/harshyadav-25/DSA/tree/master/0118-pascals-triangle) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/harshyadav-25/DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0338-counting-bits](https://github.com/harshyadav-25/DSA/tree/master/0338-counting-bits) |
