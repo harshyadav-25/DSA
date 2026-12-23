@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0658-find-k-closest-elements](https://github.com/harshyadav-25/DSA/tree/master/0658-find-k-closest-elements) |
 | [0682-baseball-game](https://github.com/harshyadav-25/DSA/tree/master/0682-baseball-game) |
 | [0705-design-hashset](https://github.com/harshyadav-25/DSA/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/harshyadav-25/DSA/tree/master/0706-design-hashmap) |
 | [0739-daily-temperatures](https://github.com/harshyadav-25/DSA/tree/master/0739-daily-temperatures) |
 | [0806-number-of-lines-to-write-string](https://github.com/harshyadav-25/DSA/tree/master/0806-number-of-lines-to-write-string) |
 | [0821-shortest-distance-to-a-character](https://github.com/harshyadav-25/DSA/tree/master/0821-shortest-distance-to-a-character) |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/harshyadav-25/DSA/tree/master/0567-permutation-in-string) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/harshyadav-25/DSA/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0705-design-hashset](https://github.com/harshyadav-25/DSA/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/harshyadav-25/DSA/tree/master/0706-design-hashmap) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/harshyadav-25/DSA/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0904-fruit-into-baskets](https://github.com/harshyadav-25/DSA/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/harshyadav-25/DSA/tree/master/0930-binary-subarrays-with-sum) |
@@ -479,6 +481,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0622-design-circular-queue](https://github.com/harshyadav-25/DSA/tree/master/0622-design-circular-queue) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/harshyadav-25/DSA/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0705-design-hashset](https://github.com/harshyadav-25/DSA/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/harshyadav-25/DSA/tree/master/0706-design-hashmap) |
 | [0707-design-linked-list](https://github.com/harshyadav-25/DSA/tree/master/0707-design-linked-list) |
 | [1352-product-of-the-last-k-numbers](https://github.com/harshyadav-25/DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/harshyadav-25/DSA/tree/master/1357-apply-discount-every-n-orders) |
@@ -556,6 +559,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0237-delete-node-in-a-linked-list](https://github.com/harshyadav-25/DSA/tree/master/0237-delete-node-in-a-linked-list) |
 | [0622-design-circular-queue](https://github.com/harshyadav-25/DSA/tree/master/0622-design-circular-queue) |
 | [0705-design-hashset](https://github.com/harshyadav-25/DSA/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/harshyadav-25/DSA/tree/master/0706-design-hashmap) |
 | [0707-design-linked-list](https://github.com/harshyadav-25/DSA/tree/master/0707-design-linked-list) |
 | [0725-split-linked-list-in-parts](https://github.com/harshyadav-25/DSA/tree/master/0725-split-linked-list-in-parts) |
 | [0876-middle-of-the-linked-list](https://github.com/harshyadav-25/DSA/tree/master/0876-middle-of-the-linked-list) |
@@ -1087,4 +1091,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/harshyadav-25/DSA/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/harshyadav-25/DSA/tree/master/0706-design-hashmap) |
 <!---LeetCode Topics End-->
