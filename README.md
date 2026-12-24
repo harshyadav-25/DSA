@@ -290,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/harshyadav-25/DSA/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/harshyadav-25/DSA/tree/master/0319-bulb-switcher) |
 | [0384-shuffle-an-array](https://github.com/harshyadav-25/DSA/tree/master/0384-shuffle-an-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/harshyadav-25/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/harshyadav-25/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -1092,4 +1093,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0705-design-hashset](https://github.com/harshyadav-25/DSA/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/harshyadav-25/DSA/tree/master/0706-design-hashmap) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/harshyadav-25/DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
