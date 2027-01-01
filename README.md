@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/harshyadav-25/DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/harshyadav-25/DSA/tree/master/0118-pascals-triangle) |
 | [0130-surrounded-regions](https://github.com/harshyadav-25/DSA/tree/master/0130-surrounded-regions) |
+| [0152-maximum-product-subarray](https://github.com/harshyadav-25/DSA/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/harshyadav-25/DSA/tree/master/0169-majority-element) |
 | [0200-number-of-islands](https://github.com/harshyadav-25/DSA/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/harshyadav-25/DSA/tree/master/0209-minimum-size-subarray-sum) |
@@ -696,6 +697,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/harshyadav-25/DSA/tree/master/0064-minimum-path-sum) |
 | [0118-pascals-triangle](https://github.com/harshyadav-25/DSA/tree/master/0118-pascals-triangle) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/harshyadav-25/DSA/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0152-maximum-product-subarray](https://github.com/harshyadav-25/DSA/tree/master/0152-maximum-product-subarray) |
 | [0338-counting-bits](https://github.com/harshyadav-25/DSA/tree/master/0338-counting-bits) |
 | [0877-stone-game](https://github.com/harshyadav-25/DSA/tree/master/0877-stone-game) |
 | [1162-as-far-from-land-as-possible](https://github.com/harshyadav-25/DSA/tree/master/1162-as-far-from-land-as-possible) |
